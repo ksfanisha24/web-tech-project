@@ -1,0 +1,15 @@
+/**
+ * File: assets/Customer/css/customer.css
+ * Purpose: Role-specific stylesheet for the Customer storefront module (Member 3).
+ *
+ * Will style:
+ * - View/Customer/register.phpView/Customer/login.php
+ * - View/Customer/home.php (hero bannerfeatured categoriesproduct highlights)
+ * - View/Customer/products.php (catalog gridfilterssearch bar)
+ * - View/Customer/product_details.php (galleryvariant selectorsadd-to-cart area)
+ * - View/Customer/cart.phpView/Customer/checkout.phpView/Customer/order_history.php
+ * - View/Customer/profile.php
+ *
+ * Loaded alongside assets/common/css/common.css.
+ * Note: Documentation only. Add actual CSS rules during the implementation phase.
+ */

@@ -1,0 +1,135 @@
+/**
+ * File: assets/common/css/common.css
+ * Purpose: Shared foundation styles for the Clothing Brand Management System.
+ */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arialsans-serif;
+    line-height: 1.6;
+    background-color: #f7f7f7;
+    color: #222222;
+}
+
+.site-header {
+    background-color: #1f2937;
+    color: #ffffff;
+    padding: 14px 24px;
+}
+
+.header-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.brand-name a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.main-nav a {
+    color: #e5e7eb;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.main-nav a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+.user-info {
+    font-size: 13px;
+    color: #9ca3af;
+}
+
+.main-content {
+    max-width: 1100px;
+    margin: 24px auto;
+    padding: 0 20px;
+    min-height: 65vh;
+}
+
+.flash-messages {
+    margin-bottom: 16px;
+}
+
+.alert {
+    padding: 10px 14px;
+    border-radius: 4px;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.alert-success {
+    background-color: #d1fae5;
+    color: #065f46;
+}
+
+.alert-error {
+    background-color: #fee2e2;
+    color: #991b1b;
+}
+
+.alert-info {
+    background-color: #dbeafe;
+    color: #1e40af;
+}
+
+.welcome-section {
+    background-color: #ffffff;
+    padding: 32px;
+    border-radius: 6px;
+    border: 1px solid #e5e7eb;
+}
+
+.welcome-section h1 {
+    margin-bottom: 12px;
+}
+
+.welcome-section p {
+    margin-bottom: 14px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 8px 16px;
+    background-color: #1f2937;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 14px;
+    margin-right: 8px;
+}
+
+.btn-secondary {
+    background-color: #4b5563;
+}
+
+.site-footer {
+    text-align: center;
+    padding: 16px;
+    color: #6b7280;
+    font-size: 13px;
+    border-top: 1px solid #e5e7eb;
+    margin-top: 32px;
+}

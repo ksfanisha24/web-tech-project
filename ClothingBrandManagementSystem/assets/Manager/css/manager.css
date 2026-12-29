@@ -1,0 +1,14 @@
+/**
+ * File: assets/Manager/css/manager.css
+ * Purpose: Role-specific stylesheet for the Manager module (Member 2).
+ *
+ * Will style:
+ * - View/Manager/register.phpView/Manager/login.php
+ * - View/Manager/dashboard.php (KPI cardsoperational overview)
+ * - View/Manager/inventory.php (stock level tableslow-stock indicators)
+ * - View/Manager/sales_report.php (report filterschartsand summary tables)
+ * - View/Manager/profile.php
+ *
+ * Loaded alongside assets/common/css/common.css.
+ * Note: Documentation only. Add actual CSS rules during the implementation phase.
+ */

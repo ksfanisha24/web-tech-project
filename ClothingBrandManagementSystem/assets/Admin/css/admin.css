@@ -1,0 +1,14 @@
+/**
+ * File: assets/Admin/css/admin.css
+ * Purpose: Role-specific stylesheet for the Admin module (Member 1).
+ *
+ * Will style:
+ * - View/Admin/register.phpView/Admin/login.php
+ * - View/Admin/dashboard.php (summary cardsactivity panelsadmin sidebar/layout)
+ * - View/Admin/manage_users.php (user tablesrole badgesstatus toggles)
+ * - View/Admin/manage_products.phpView/Admin/manage_categories.php
+ * - View/Admin/profile.php
+ *
+ * Loaded alongside assets/common/css/common.css.
+ * Note: Documentation only. Add actual CSS rules during the implementation phase.
+ */

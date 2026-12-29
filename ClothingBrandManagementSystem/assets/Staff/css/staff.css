@@ -1,0 +1,15 @@
+/**
+ * File: assets/Staff/css/staff.css
+ * Purpose: Role-specific stylesheet for the Staff fulfillment module (Member 4).
+ *
+ * Will style:
+ * - View/Staff/register.phpView/Staff/login.php
+ * - View/Staff/dashboard.php (fulfillment workload cards)
+ * - View/Staff/orders.phpView/Staff/completed_orders.php
+ * - View/Staff/processing_notes.php (note cardsinput form)
+ * - View/Staff/delivery.php (tracking tablestatus badges)
+ * - View/Staff/profile.php
+ *
+ * Loaded alongside assets/common/css/common.css.
+ * Note: Documentation only. Add actual CSS rules during the implementation phase.
+ */
