@@ -1,0 +1,30 @@
+/*
+ * File: assets/Admin/css/admin.css
+ * Purpose: Simple Admin-specific styling (Blush Pink & Sage Green theme).
+ */
+
+.admin-actions-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.status-select {
+    padding: 5px 7px;
+    border: 1px solid #c9d9c0;
+    border-radius: 4px;
+    font-size: 12px;
+    background-color: #fffdfb;
+}
+
+.variant-box {
+    background-color: #edf4e8;
+    border: 1px solid #c9d9c0;
+    border-radius: 5px;
+    padding: 14px;
+    margin-top: 12px;
+}
+
+.pending-highlight td {
+    background-color: #fce8ee;
+}
