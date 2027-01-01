@@ -1,0 +1,26 @@
+/*
+ * File: assets/Manager/css/manager.css
+ * Purpose: Simple Manager-specific styling (Blush Pink & Sage Green theme).
+ */
+
+.low-stock-row td {
+    background-color: #f9e6d8;
+}
+
+.report-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.report-grid .card {
+    flex: 1 1 320px;
+}
+
+.stock-input {
+    width: 72px;
+    padding: 5px;
+    border: 1px solid #c9d9c0;
+    border-radius: 4px;
+    background-color: #fffdfb;
+}
